@@ -1,4 +1,4 @@
-package com.raman.lfucache;
+package com.raman.leetcodedesign.lfucache;
 
 public class Main {
     public static void main(String[] args) {

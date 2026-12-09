@@ -1,4 +1,4 @@
-package com.raman.bst;
+package com.raman.dsa.bst.impl;
 
 
 public class Node {

@@ -1,4 +1,4 @@
-package com.raman.bst;
+package com.raman.dsa.bst.impl;
 
 public class Main {
     public static void main(String[] args) {

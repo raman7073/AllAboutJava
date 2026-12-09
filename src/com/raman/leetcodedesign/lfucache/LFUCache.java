@@ -1,4 +1,4 @@
-package com.raman.lfucache;
+package com.raman.leetcodedesign.lfucache;
 import java.util.HashMap;
 import java.util.Map;
 

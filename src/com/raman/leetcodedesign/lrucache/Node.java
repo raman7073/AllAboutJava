@@ -1,4 +1,4 @@
-package com.raman.lrucache;
+package com.raman.leetcodedesign.lrucache;
 
 public class Node {
     int key;
