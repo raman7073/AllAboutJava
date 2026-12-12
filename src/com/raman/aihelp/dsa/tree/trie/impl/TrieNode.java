@@ -1,4 +1,4 @@
-package com.raman.aihelp.dsa.trie.impl;
+package com.raman.aihelp.dsa.tree.trie.impl;
 
 public class TrieNode {
     boolean isEndOfWord;

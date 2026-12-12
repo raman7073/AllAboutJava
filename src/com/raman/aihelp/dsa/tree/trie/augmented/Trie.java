@@ -1,4 +1,4 @@
-package com.raman.aihelp.dsa.trie.augmented;
+package com.raman.aihelp.dsa.tree.trie.augmented;
 
 
 import java.util.ArrayList;
